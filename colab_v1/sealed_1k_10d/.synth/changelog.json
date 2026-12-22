@@ -1,0 +1,97 @@
+{
+  "schema": "synth.asset.changelog/v1",
+  "asset_id": "qualia://poiesis/colonial-whaling-rowboat-1834/v1",
+  "head_rev": 1,
+  "total_effort_minutes": 0,
+  "revisions": [
+    {
+      "rev_number": 1,
+      "revision_id": "r1",
+      "predecessor_ids": [],
+      "action": "Convert3D",
+      "created_at_epoch_s": 1797935918,
+      "user": {
+        "did": "Timothy Charles Holborn",
+        "display_name": "Timothy Charles Holborn",
+        "role": "Steward",
+        "organization": "Webizen / Qualia",
+        "jurisdiction": "AU",
+        "work_status": "SelfFunded"
+      },
+      "agent": {
+        "agent_id": "agent-synth-mcp",
+        "model_name": "Antigravity Agent",
+        "model_version": "2026-11",
+        "role": "authoring",
+        "within_validated_scope": true
+      },
+      "harness": {
+        "harness_name": "Webizen AI Synth 3D Converter",
+        "synth_version": "0.0.41.32",
+        "synth_binary_sha256": null,
+        "gpu_backend": "native",
+        "quality_profile": "production16"
+      },
+      "source_vibe_sha256": "5ae365e8f146f070b4c6b0db31b93788c0485c8009269f5ac3f76f47ec3b969d",
+      "outputs_merkle_root": "4ab815dbee5c375f789b61ebe2a9ff11a9aa5c304d0328ac9f32193c11c4c888",
+      "hmc_sha256": null,
+      "epistemic_horizon_q42_sha256": null,
+      "changed_resources": [
+        {
+          "key": "colonial_whaling_rowboat_1834_1k-archetype.10d",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "9e171581f13d2a39b92b044f0f64af74502800a2c83580c4b6921192e75774d8",
+          "bytes": 3868864
+        },
+        {
+          "key": "textures/tex_00.png",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "9d8d8c3df105c761ef3a6e6f0e7e3b77bbb4a0c442708ecf00003c2f08ca0749",
+          "bytes": 1088969
+        },
+        {
+          "key": "colonial_whaling_rowboat_1834_1k-provenance.n3",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "5ce14aa277876a39da26b53c75a155910336fe3e55b9910be344361b6b3a7e95",
+          "bytes": 1088
+        },
+        {
+          "key": "colonial_whaling_rowboat_1834_1k-provenance.q42",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "5093cccd2785a7beb92ffc870d0a43849183177fdaf925902e4cfe34f29bd7e9",
+          "bytes": 2237
+        },
+        {
+          "key": "manifest.q42.yaml",
+          "op": "Added",
+          "old_sha256": null,
+          "new_sha256": "0c63fccf8c5edc4f8cb52474f81a1b618f4f4eb3f9e944f56f5f58641d534c82",
+          "bytes": 1325
+        }
+      ],
+      "economics": {
+        "human_effort_minutes": 0,
+        "capital_advanced_cents": 0,
+        "reimbursable_expense_cents": 0,
+        "currency": "AUD",
+        "work_status": "SelfFunded",
+        "input_tokens": null,
+        "output_tokens": null,
+        "reasoning_tokens": null,
+        "local_inference": false,
+        "wall_time_ms": 0,
+        "asset_work_units": 0,
+        "peak_ram_bytes": 0,
+        "estimated_energy_joules": null
+      },
+      "license_contract_digest": "6d8a8b541e3a8e6d2cc0b9a506972b7f4b8935a6464330700990f3f7361aaeca",
+      "revision_commitment_sha256": "b942b6d2149c0cc049e8edb08ce6eebfd00b0619b473b4b1443b8574ba3dd2d5",
+      "attestation_kind": "host_build_attestation",
+      "summary": "Converted 3D asset C:\\github\\poiesis\\colonial-whaling-rowboat-1834\\colab_v1\\colonial_whaling_rowboat_1834_1k.glb under license CC-BY-NC-ND-4.0"
+    }
+  ]
+}

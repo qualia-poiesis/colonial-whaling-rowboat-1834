@@ -1,0 +1,18 @@
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix src-lic: <https://ns.webcivics.net/source-asset-licensing/> .
+
+<qualia://poiesis/colonial-whaling-rowboat-1834/v1> a src-lic:ConvertedEmbodiment ;
+src-lic:compiled10dCrc32c 1048067437 ;
+prov:wasDerivedFrom <qualia://poiesis/colonial-whaling-rowboat-1834/v1#source> .
+
+<qualia://poiesis/colonial-whaling-rowboat-1834/v1#source> a src-lic:SourceAssetRecord ;
+src-lic:sourceFormat "glb" ;
+src-lic:sourceByteLength 8449388 ;
+src-lic:sourceCrc32c 3854118431 ;
+src-lic:sourceSha256 "5ae365e8f146f070b4c6b0db31b93788c0485c8009269f5ac3f76f47ec3b969d"^^xsd:hexBinary ;
+src-lic:hasLicenseTier <https://ns.webcivics.net/source-asset-licensing/AuthorMoralRightsQualiaCcByNcNd> ;
+src-lic:spdxIdentifier "CC-BY-NC-ND-4.0" ;
+src-lic:attributionNotice "Copyright (c) 2026 Timothy Charles Holborn — Permissive Commons / CC BY-NC-ND 4.0. Synthesized via Hunyuan3D-2 on NVIDIA L4." .
