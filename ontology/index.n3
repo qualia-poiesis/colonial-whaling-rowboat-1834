@@ -1,0 +1,16 @@
+@prefix qualia: <https://ns.civics.au/qualiadb/ontology#> .
+@prefix poiesis: <https://ns.civics.au/poiesis/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ns.civics.au/poiesis/entities/colonial-whaling-rowboat-1834> a poiesis:EngineeredArtefactTwin ;
+    dct:title "Colonial Whaling Rowboat (1834)" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:assetCategory "colonial_static" ;
+    qualia:stratumL0 "historical_foundation_plinth_or_hull_datum_m64" ;
+    qualia:stratumL1 "static_rigid_heritage_assembly_zero_skeletal_joints" ;
+    qualia:stratumL2 "timber_weathering_moisture_and_thermal_expansion" ;
+    qualia:stratumL3 "seasoned_hardwood_stone_canvas_iron_and_brass_bsdf" ;
+    qualia:stratumL4 "conservation_grade_bio_deterioration_monitoring" ;
+    qualia:stratumL5 "australian_historical_record_provenance_socket_graph" ;
+    qualia:stratumL6QuantumPhysics "principled_bsdf_patina_and_photonic_pbr" .

@@ -1,0 +1,44 @@
+import "vibe:0.1/math" as math;
+requires [capability("capability.invoke")];
+
+// colonial-whaling-rowboat-1834 historical heritage artefact conservation runtime script.
+let entity_iri = "https://ns.civics.au/poiesis/entities/colonial-whaling-rowboat-1834";
+let anchor = capability.invoke("qualia.heritage.evaluate_conservation_state", {
+    entity_iri: entity_iri,
+    width_m: 5.583,
+    height_m: 1.451,
+    length_m: 2.147,
+    static_rigid: true
+});
+
+pure fn clamp(v: f64, lo: f64, hi: f64) -> f64 {
+    if v < lo { return lo; }
+    if v > hi { return hi; }
+    return v;
+}
+
+pure fn evaluate_material_weathering(humidity_pct: f64, wind_ms: f64) {
+    let rh = clamp(humidity_pct, 10.0, 100.0);
+    return {
+        entity_iri: entity_iri,
+        moisture_index: rh * 0.01,
+        wind_load_n: 0.6125 * wind_ms * wind_ms * 8.101
+    };
+}
+
+pure fn inspect_archive_anchor(epoch_year: f64) {
+    return {
+        entity_iri: entity_iri,
+        epoch_year: clamp(epoch_year, 1820.0, 2026.0),
+        static_rigid: true,
+        ground_datum_y_m: 0.0
+    };
+}
+
+pure fn describe_heritage_state(humidity_pct: f64, epoch_year: f64) {
+    return {
+        entity_iri: entity_iri,
+        weathering: evaluate_material_weathering(humidity_pct, 4.0),
+        anchor: inspect_archive_anchor(epoch_year)
+    };
+}
