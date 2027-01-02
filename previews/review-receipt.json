@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 3773824,
-    "path": "\\\\?\\C:\\github\\poiesis\\colonial-whaling-rowboat-1834\\dist\\colonial-whaling-rowboat-1834.10d",
+    "path": "colonial-whaling-rowboat-1834/dist/colonial-whaling-rowboat-1834.10d",
     "sha256": "295b72b8bed0b5eac5858c2a5b128794e028fd6156d4d3fea714cc8d4ca6af31"
   },
   "textures": {
     "asset_key": "outputs/colonial-whaling-rowboat-1834.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\colonial-whaling-rowboat-1834\\dist\\colonial-whaling-rowboat-1834.hmc",
+    "hmc_path": "colonial-whaling-rowboat-1834/dist/colonial-whaling-rowboat-1834.hmc",
     "hmc_sha256": "73297a001d4fe7e0f8d9d7b61fd6329410bf05642fe0edf193dea6cb0d7faae3",
     "requested": 1,
     "resident": 1
